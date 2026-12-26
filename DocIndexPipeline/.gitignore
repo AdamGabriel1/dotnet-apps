@@ -1,0 +1,23 @@
+# Build .NET
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+
+# Bancos e dados locais
+*.db
+*.db-wal
+*.db-shm
+*.zip
+
+# Segredos e ambiente
+.env
+.env.*
+!.env.example
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vs/
+.idea/

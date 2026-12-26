@@ -1,0 +1,14 @@
+:root{--accent:#7a1f4b;--on-accent:#fff;--link:light-dark(#7a1f4b,#f49bc4)}
+.narrow{max-width:680px}
+.drop{position:relative;border:2px dashed light-dark(#a3a6ae,#5b5e67);border-radius:8px;padding:38px 20px;text-align:center;cursor:pointer;font-weight:400}
+.drop b{font-size:17px}.drop:hover,.drop.over,.drop:focus-within{border-color:var(--link);background:var(--soft)}
+.drop .file{position:absolute;inset:0;height:100%;opacity:0;cursor:pointer}
+.picked{border-bottom:1px solid var(--line);padding:6px 0}.picked span:first-child{flex:1}
+summary{cursor:pointer;padding:18px 0;font-weight:600}
+article{padding:14px 0;border-top:1px solid var(--line);max-width:90ch}article p{margin:6px 0 0;max-width:none}.name{font-size:17px;font-weight:650}
+.diff{border:1px solid var(--line);border-radius:6px;overflow:auto;max-height:70vh}
+.diff div{padding:2px 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.diff .add{background:light-dark(#dcf5e3,#143a22)}.diff .rem{background:light-dark(#fde2e3,#4a1a1f)}.diff .gap{color:var(--dim);background:var(--soft);padding-block:6px}
+.texto{white-space:pre-wrap;overflow-wrap:anywhere;max-height:65vh;overflow:auto;border:1px solid var(--line);border-radius:6px;padding:14px;line-height:1.55}
+.acoes{margin-top:8px}.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.head h3{flex:1;margin:0}dialog dl{margin-top:14px}dialog h3+button{margin-bottom:12px}

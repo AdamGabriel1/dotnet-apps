@@ -1,0 +1,18 @@
+services:
+  docindex:
+    build: .
+    image: docindexpipeline:latest
+    container_name: docindex
+    ports:
+      - "8080:8080"
+    environment:
+      ConnectionStrings__Default: "Data Source=/app/data/docindex.db"
+      Ingest__StoragePath: /app/data/storage
+      Ingest__AuthorizedDirectory: /app/data/incoming
+      Serilog__MinimumLevel__Default: Information
+    volumes:
+      - docindex-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  docindex-data:
