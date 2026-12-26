@@ -1,10 +1,17 @@
-name: ci
+name: DocIndexPipeline
 on:
   push:
     branches: [main]
+    paths: ['DocIndexPipeline/**', '.github/workflows/DocIndexPipeline.yml']
   pull_request:
+    paths: ['DocIndexPipeline/**', '.github/workflows/DocIndexPipeline.yml']
+
 permissions:
   contents: read
+defaults:
+  run:
+    working-directory: DocIndexPipeline
+
 jobs:
   ci:
     runs-on: ubuntu-latest
