@@ -1,0 +1,14 @@
+# Contexto de build mínimo: nada além de fonte/config
+**/bin/
+**/obj/
+**/.git/
+**/.vs/
+**/.idea/
+tests/
+tools/
+*.db
+*.db-wal
+*.db-shm
+.env
+.gitignore
+docker-compose.yml

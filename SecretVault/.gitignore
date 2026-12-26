@@ -1,0 +1,21 @@
+# Build artefatos
+**/bin/
+**/obj/
+**/*.user
+
+# IDE
+.vs/
+.idea/
+*.swp
+
+# Bancos locais e derivados de execução
+*.db
+*.db-wal
+*.db-shm
+
+# Segredos
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db

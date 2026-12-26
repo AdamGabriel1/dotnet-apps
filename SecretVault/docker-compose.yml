@@ -1,0 +1,26 @@
+services:
+  secretvault:
+    build: .
+    image: secretvault:latest
+    container_name: secretvault-api
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      # Fail-fast: compose se recusa a subir sem a MasterKey definida no .env
+      SECRETVAULT_MASTER_KEY: ${SECRETVAULT_MASTER_KEY:?defina SECRETVAULT_MASTER_KEY no arquivo .env (openssl rand -base64 32)}
+      SECRETVAULT_ROOT_TOKEN: ${SECRETVAULT_ROOT_TOKEN:-}
+      Database__Provider: Sqlite
+      Database__ConnectionString: Data Source=/data/secretvault.db
+    volumes:
+      - vault-data:/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  vault-data:
