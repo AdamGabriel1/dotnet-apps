@@ -18,8 +18,7 @@ Abra a raiz do servidor (`http://localhost:8080/` no Docker) para enviar documen
 
 Não há autenticação, nem na API nem na interface: não exponha a porta fora de uma rede confiável.
 
-A primeira aba é o **Portal de Atas, Leis e Memorandos** (classificação, busca com filtros, notas no vault do mdforge):
-veja [docs/PORTAL.md](../docs/PORTAL.md).
+A primeira aba é o **Portal de Atas, Leis e Memorandos** (classificação, busca com filtros, notas no vault do mdforge).
 
 ## Exemplos (curl)
 
